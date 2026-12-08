@@ -2,19 +2,10 @@
 
 <h1 align="center">Juan Vinícius Goes</h1>
 
-<p align="center">
-  <code>Esse quam videri</code> &nbsp;·&nbsp; ser, e não parecer.
-</p>
-
-<p align="center">
-  Dev Python curioso por entender como as coisas funcionam por baixo dos panos.<br/>
-  Fora do código: clarinete, violão e a <a href="https://github.com/Ethos-Foundation">Ethos</a>.
-</p>
-
 <br/>
 
 <p align="center">
-  <img src="./neofetch.svg" alt="neofetch — Juan Vinícius" width="820" />
+  <img src="./sobre.svg" alt="sobre.py — Juan Vinícius Goes" width="820" />
 </p>
 
 <br/>
